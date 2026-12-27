@@ -3,13 +3,13 @@ Llicència d'ús
 
 © 2026 Gerard. Tots els drets reservats.
 
-El VBS és gratuït. Si l'instal·les i el fas servir, acceptes aquestes
-condicions.
+Anotar amb el VBS és gratis. Si l'instal·les i el fas servir, acceptes
+aquestes condicions.
 
 
 1. El que pots fer
 
-- Fer servir el VBS gratis: tu, el teu club o els teus entrenadors i
+- Anotar gratis amb el VBS: tu, el teu club o els teus entrenadors i
   entrenadores, en partits i entrenaments de qualsevol categoria. Sense
   clau, per obrir i mirar partits, sense límit de temps; per anotar-ne, amb
   una clau de l'autor (punt 3).
@@ -17,6 +17,17 @@ condicions.
   per a un de sol: punt 3).
 - Passar l'instal·lador a altres persones tal com l'has rebut, sense cobrar
   res per ell.
+
+Els plans de pagament. El vídeo (Clips) i els informes a fons (els de Voleibol
+Stats) poden passar a ser de pagament:
+
+- Mentre no hi hagi cap pla de pagament a la venda, van inclosos en totes
+  les claus, sense pagar.
+- Si la teva clau és d'abans que surti a la venda el primer pla, conserves
+  sense pagar tot el que et donava, mentre la clau valgui (punt 3).
+- Si contractes un pla, valen també les condicions que acceptis en
+  contractar-lo, i manen elles si diuen una cosa diferent d'aquesta
+  llicència.
 
 
 2. El que no pots fer
@@ -45,16 +56,22 @@ només obre partits per mirar-los.
   partits: els partits i la resta de dades que tinguis no es toquen.
 - Per activar la clau, i després cada vegada que hi ha connexió (en obrir el
   VBS i cada sis hores), el VBS es connecta al servidor de claus de l'autor i
-  hi envia només això: la clau, un identificador de l'ordinador (un resum
-  calculat a partir de l'identificador del Windows, que no s'envia mai) i la
-  versió del VBS. Res dels partits, dels equips ni de cap altra dada teva.
+  hi envia només això: la clau, un identificador de l'ordinador (uns resums
+  calculats a partir de l'identificador del Windows i de la placa, el
+  processador i el disc, que no s'envien mai) i la versió del VBS. Res dels
+  partits, dels equips ni de cap altra dada teva.
 - Al servidor, la clau porta el nom que li ha posat l'autor, una nota seva i,
-  si en té, la data fins a la qual val, amb aquest identificador, la versió i
-  les dates de l'activació i de l'última comprovació. L'adreça IP no s'hi
+  si en té, la data fins a la qual val, amb aquest identificador, la versió,
+  les dates de l'activació i de l'última comprovació, i si s'ha fet servir o
+  provat en un altre ordinador (quants cops i quan). L'adreça IP no s'hi
   guarda, tot i que, com en qualsevol connexió a internet, la veu el
   proveïdor que allotja el servidor (Cloudflare).
 - Sense connexió, la clau segueix valent fins a 14 dies des de l'última
   comprovació.
+- Cada partit que deses porta a dins la versió del VBS i una marca de la clau
+  amb què s'ha fet i de la clau amb què s'ha desat per últim cop. De la marca
+  no es pot treure la clau ni qui ets, però l'autor, si té el fitxer, pot
+  saber de quina clau és. El VBS no li envia cap partit.
 
 
 4. Les teves dades són teves

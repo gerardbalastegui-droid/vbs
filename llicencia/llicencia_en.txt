@@ -3,18 +3,30 @@ License agreement
 
 © 2026 Gerard. All rights reserved.
 
-VBS is free. By installing and using it, you accept these terms.
+Scouting with VBS is free. By installing and using it, you accept these
+terms.
 
 
 1. What you can do
 
-- Use VBS for free: yourself, your club or your coaches, in matches and
-  practices at any level. Without a key, to open and view matches, with no
+- Scout for free with VBS: yourself, your club or your coaches, in matches
+  and practices at any level. Without a key, to open and view matches, with no
   time limit; to scout them, with a key from the author (section 3).
 - Install it on as many computers as you like (a key, however, works on
   only one: section 3).
 - Pass the installer on to other people exactly as you received it, without
   charging anything for it.
+
+Paid plans. Video (Clips) and the in-depth reports (the Voleibol Stats ones)
+may become paid features:
+
+- As long as no paid plan is on sale, they are included with every key, at no
+  cost.
+- If your key dates from before the first plan goes on sale, you keep
+  everything it gave you at no cost, for as long as the key is valid
+  (section 3).
+- If you take out a plan, the terms you accept when doing so apply as well,
+  and they prevail where they differ from this license.
 
 
 2. What you cannot do
@@ -41,16 +53,22 @@ VBS only opens matches to view them.
   your matches and the rest of your data are not touched.
 - To activate the key, and then whenever there is a connection (when VBS opens
   and every six hours), VBS connects to the author's key server and sends only
-  this: the key, an identifier of the computer (a digest computed from the
-  Windows identifier, which is never sent) and the version of VBS. Nothing
+  this: the key, an identifier of the computer (digests computed from the
+  Windows identifier and from the motherboard, the processor and the disk,
+  which are never sent) and the version of VBS. Nothing
   from your matches, your teams or any other data of yours.
 - On the server, the key carries the name the author gave it, a note of
   theirs and, if it has one, the date until which it is valid, along with
-  that identifier, the version and the dates of activation and of the last
-  check. The IP address is not stored, although, as with any internet
+  that identifier, the version, the dates of activation and of the last
+  check, and whether it has been used or tried on another computer (how many
+  times and when). The IP address is not stored, although, as with any internet
   connection, the provider hosting the server (Cloudflare) sees it.
 - Without a connection, the key stays valid for up to 14 days after the
   last check.
+- Every match you save carries the version of VBS and a mark of the key it was
+  made with and of the key it was last saved with. The mark reveals neither
+  the key nor who you are, but the author, given the file, can tell which key
+  it belongs to. VBS does not send the author any match.
 
 
 4. Your data is yours

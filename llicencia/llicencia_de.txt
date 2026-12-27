@@ -3,20 +3,31 @@ Lizenzvereinbarung
 
 © 2026 Gerard. Alle Rechte vorbehalten.
 
-VBS ist kostenlos. Mit der Installation und Nutzung akzeptierst du diese
-Bedingungen.
+Scouten mit VBS ist kostenlos. Mit der Installation und Nutzung akzeptierst
+du diese Bedingungen.
 
 
 1. Was du darfst
 
-- VBS kostenlos nutzen: du selbst, dein Verein oder deine Trainerinnen und
-  Trainer, in Spielen und Trainings jeder Spielklasse. Ohne Schlüssel zum
+- Kostenlos mit VBS scouten: du selbst, dein Verein oder deine Trainerinnen
+  und Trainer, in Spielen und Trainings jeder Spielklasse. Ohne Schlüssel zum
   Öffnen und Ansehen von Spielen, ohne zeitliche Begrenzung; zum Scouten mit
   einem Schlüssel vom Autor (Punkt 3).
 - Es auf beliebig vielen Computern installieren (ein Schlüssel gilt dagegen
   nur für einen: Punkt 3).
 - Das Installationsprogramm unverändert an andere weitergeben, ohne Geld
   dafür zu verlangen.
+
+Bezahlte Pläne. Video (Clips) und die ausführlichen Berichte (die von Voleibol
+Stats) können kostenpflichtig werden:
+
+- Solange kein bezahlter Plan erhältlich ist, sind sie in jedem Schlüssel
+  kostenlos enthalten.
+- Stammt dein Schlüssel aus der Zeit, bevor der erste Plan erhältlich ist,
+  behältst du kostenlos alles, was er dir gegeben hat, solange der Schlüssel
+  gilt (Punkt 3).
+- Schließt du einen Plan ab, gelten zusätzlich die Bedingungen, die du dabei
+  akzeptierst. Weichen sie von dieser Lizenz ab, haben sie Vorrang.
 
 
 2. Was du nicht darfst
@@ -48,17 +59,24 @@ Schlüssel öffnet VBS Spiele nur zum Ansehen.
 - Zum Aktivieren des Schlüssels und danach immer, wenn eine Verbindung besteht
   (beim Öffnen von VBS und alle sechs Stunden), verbindet sich VBS mit dem
   Schlüsselserver des Autors und sendet nur Folgendes: den Schlüssel, eine
-  Kennung des Computers (einen Hashwert, berechnet aus der Windows-Kennung,
-  die selbst nie gesendet wird) und die Version von VBS. Nichts aus deinen
+  Kennung des Computers (Hashwerte, berechnet aus der Windows-Kennung sowie
+  aus Hauptplatine, Prozessor und Festplatte, die selbst nie gesendet
+  werden) und die Version von VBS. Nichts aus deinen
   Spielen, Mannschaften oder sonstigen Daten.
 - Auf dem Server trägt der Schlüssel den Namen, den der Autor ihm gegeben hat,
   eine Notiz von ihm und, falls vorhanden, das Datum, bis zu dem er gilt,
-  zusammen mit dieser Kennung, der Version und dem Datum der Aktivierung und
-  der letzten Prüfung. Die IP-Adresse wird nicht gespeichert, auch wenn sie,
-  wie bei jeder Internetverbindung, der Anbieter sieht, der den Server
-  bereitstellt (Cloudflare).
+  zusammen mit dieser Kennung, der Version, dem Datum der Aktivierung und der
+  letzten Prüfung und der Angabe, ob er auf einem anderen Computer benutzt
+  oder ausprobiert wurde (wie oft und wann). Die IP-Adresse wird nicht
+  gespeichert, auch wenn sie, wie bei jeder Internetverbindung, der Anbieter
+  sieht, der den Server bereitstellt (Cloudflare).
 - Ohne Verbindung bleibt der Schlüssel bis zu 14 Tage nach der letzten
   Prüfung gültig.
+- Jedes Spiel, das du speicherst, enthält die Version von VBS und eine
+  Markierung des Schlüssels, mit dem es erstellt, und des Schlüssels, mit dem
+  es zuletzt gespeichert wurde. Aus der Markierung lassen sich weder der
+  Schlüssel noch deine Person ablesen, aber der Autor kann, wenn er die Datei
+  hat, erkennen, zu welchem Schlüssel sie gehört. VBS sendet ihm keine Spiele.
 
 
 4. Deine Daten gehören dir

@@ -3,12 +3,13 @@ Licencia de uso
 
 © 2026 Gerard. Todos los derechos reservados.
 
-El VBS es gratuito. Al instalarlo y usarlo, aceptas estas condiciones.
+Anotar con el VBS es gratis. Al instalarlo y usarlo, aceptas estas
+condiciones.
 
 
 1. Lo que puedes hacer
 
-- Usar el VBS gratis: tú, tu club o tus entrenadores y entrenadoras, en
+- Anotar gratis con el VBS: tú, tu club o tus entrenadores y entrenadoras, en
   partidos y entrenos de cualquier categoría. Sin clave, para abrir y ver
   partidos, sin límite de tiempo; para anotarlos, con una clave del autor
   (punto 3).
@@ -16,6 +17,16 @@ El VBS es gratuito. Al instalarlo y usarlo, aceptas estas condiciones.
   para uno solo: punto 3).
 - Pasar el instalador a otras personas tal como lo has recibido, sin cobrar
   nada por él.
+
+Los planes de pago. El vídeo (Clips) y los informes a fondo (los de Voleibol
+Stats) pueden pasar a ser de pago:
+
+- Mientras no haya ningún plan de pago a la venta, van incluidos en todas las
+  claves, sin pagar.
+- Si tu clave es de antes de que salga a la venta el primer plan, conservas
+  sin pagar todo lo que te daba, mientras la clave valga (punto 3).
+- Si contratas un plan, valen también las condiciones que aceptes al
+  contratarlo, y mandan ellas si dicen algo distinto de esta licencia.
 
 
 2. Lo que no puedes hacer
@@ -44,18 +55,24 @@ solo abre partidos para verlos.
   partidos: los partidos y los demás datos que tengas no se tocan.
 - Para activar la clave, y después cada vez que hay conexión (al abrir el VBS
   y cada seis horas), el VBS se conecta al servidor de claves del autor y le
-  envía solo esto: la clave, un identificador del ordenador (un resumen
-  calculado a partir del identificador de Windows, que no se envía nunca) y la
-  versión del VBS. Nada de los partidos, de los equipos ni de ningún otro dato
-  tuyo.
+  envía solo esto: la clave, un identificador del ordenador (unos resúmenes
+  calculados a partir del identificador de Windows y de la placa, el
+  procesador y el disco, que no se envían nunca) y la versión del VBS. Nada
+  de los partidos, de los equipos ni de ningún otro dato tuyo.
 - En el servidor, la clave lleva el nombre que le ha puesto el autor, una
   nota suya y, si la tiene, la fecha hasta la que vale, con ese
-  identificador, la versión y las fechas de la activación y de la última
-  comprobación. La dirección IP no se guarda, aunque, como en cualquier
+  identificador, la versión, las fechas de la activación y de la última
+  comprobación, y si se ha usado o probado en otro ordenador (cuántas veces y
+  cuándo). La dirección IP no se guarda, aunque, como en cualquier
   conexión a internet, la ve el proveedor que aloja el servidor
   (Cloudflare).
 - Sin conexión, la clave sigue valiendo hasta 14 días desde la última
   comprobación.
+- Cada partido que guardes lleva dentro la versión del VBS y una marca de la
+  clave con la que se hizo y de la clave con la que se guardó por última vez.
+  De la marca no se puede sacar la clave ni quién eres, pero el autor, si
+  tiene el archivo, puede saber de qué clave es. El VBS no le envía ningún
+  partido.
 
 
 4. Tus datos son tuyos
