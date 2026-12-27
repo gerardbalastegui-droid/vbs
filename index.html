@@ -579,6 +579,7 @@
   var IMPRESSUM = {
     nom: "Gerard Balastegui Mera",
     adreca: ["Alter Postweg 7", "21075 Hamburg", "Germany"],
+    telefon: "+49 177 5990942",   // el segon contacte (27/12/2026); buit, no surt
     correu: "vbs@voleibolstats.com"
   };
   // ------------------------------------------------------------------
@@ -1068,7 +1069,9 @@
     var linies = [].concat(IMPRESSUM.adreca || []).join("\n").split("\n")
       .map(function (l) { return l.trim(); }).filter(Boolean);
     if (!linies.length) linies = [""];
-    return linies.map(function (l) { return dadaImpressum(l, "<adreça postal>"); }).join("<br>");
+    var telefon = String(IMPRESSUM.telefon || "").trim();
+    return linies.map(function (l) { return dadaImpressum(l, "<adreça postal>"); }).join("<br>") +
+      (telefon ? "<br>Tel. " + escapa(telefon) : "");
   }
 
   function llicenciaHtml(lang) {
